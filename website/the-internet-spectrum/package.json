@@ -14,7 +14,7 @@
     "angular-ui-bootstrap": "^2.5.6",
     "angular-ui-router": "^1.0.19",
     "bootstrap": "^4.3.1",
-    "lodash-amd": "^4.17.15",
+    "lodash-amd": "^4.18.1",
     "ng-infinite-scroll": "^1.3.0",
     "picasso.js": "^0.29.1"
   }
